@@ -1,1 +1,7 @@
-document.getElementsByTagName("body")[0].innerHTML= "Dynamic Text";
+
+function foo(){
+    
+    document.getElementById("header").innerHTML= "Dynamic Text";
+}
+setTimeout(foo, 3000);
+
